@@ -1,5 +1,5 @@
-Demo
+Attention, Precieux ! La Fonderie
 
-BNO
+Quartiers Imaginaires, BNA-BBOT
 
-la Foundary
+Hybrid Player Audio (demo)
