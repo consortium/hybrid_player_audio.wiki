@@ -1,6 +1,7 @@
 ﻿accès pi
 pi:fraise
 
+http://linkme2.net/v7 
 
 Initialisation du RPi
 1.update la liste des paquets
